@@ -1,0 +1,18 @@
+# Inspected from local checkouts on 2026-12-13.
+# These numbers are not a tested compatible set and are not GitHub Release tags
+# unless the source file itself points at a release.
+blueprint:
+  inspected: "2026-12-13"
+  core:
+    version: "1.7.0"
+    source: agent-harness-blueprint/VERSION
+    meaning: CLI semver in the local checkout
+  assets:
+    version: "1.5.7"
+    source: assets-blueprint/catalog.yaml (pack core)
+    meaning: Core pack version declared in the local catalog
+    cli_compat: ">=1.4.0 <2.0.0"
+  homebrew:
+    version: "1.5.0"
+    source: homebrew-blueprint/Formula/blueprint.rb
+    meaning: Formula version. URLs point at the CLI GitHub Release v1.5.0
