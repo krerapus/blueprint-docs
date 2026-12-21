@@ -1,6 +1,6 @@
 # Configuration
 
-Source: [CLI README — Configuration](https://github.com/krerapus/agent-harness-blueprint/blob/master/README.md) and [install depths](https://github.com/krerapus/agent-harness-blueprint/blob/master/docs/install-depths.md). Not a generated dump of the YAML schema. Local checkout date: 2026-12-13.
+Source: [CLI README — Configuration](https://github.com/krerapus/agent-harness-blueprint/blob/master/README.md) and [install depths](https://github.com/krerapus/agent-harness-blueprint/blob/master/docs/install-depths.md). Not a generated dump of the YAML schema. Checked against CLI GitHub Release `v1.7.1` on 2026-12-21.
 
 ## Consumer files
 

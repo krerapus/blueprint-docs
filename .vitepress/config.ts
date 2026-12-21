@@ -18,6 +18,37 @@ const reference = [
   { text: 'Releases', link: '/releases/' },
 ]
 
+const releases = [
+  { text: 'All releases', link: '/releases/' },
+  {
+    text: 'CLI',
+    collapsed: false,
+    items: [
+      { text: '1.7.1', link: '/releases/cli-1.7.1' },
+      { text: '1.7.0', link: '/releases/cli-1.7.0' },
+      { text: '1.6.0', link: '/releases/cli-1.6.0' },
+      { text: '1.5.0', link: '/releases/cli-1.5.0' },
+      { text: '1.2.0', link: '/releases/cli-1.2.0' },
+    ],
+  },
+  {
+    text: 'Core pack',
+    collapsed: false,
+    items: [
+      { text: '1.5.7', link: '/releases/core-1.5.7' },
+      { text: '1.5.2', link: '/releases/core-1.5.2' },
+    ],
+  },
+  {
+    text: 'Homebrew Formula',
+    collapsed: false,
+    items: [
+      { text: '1.5.0', link: '/releases/formula-1.5.0' },
+      { text: '1.4.0', link: '/releases/formula-1.4.0' },
+    ],
+  },
+]
+
 const site = withMermaid(
   defineConfig({
     title: 'Blueprint',
@@ -38,6 +69,7 @@ const site = withMermaid(
         { text: 'Docs', link: '/getting-started/' },
         { text: 'Architecture', link: '/architecture/' },
         { text: 'Reference', link: '/reference/cli' },
+        { text: 'Releases', link: '/releases/' },
         {
           text: 'Repos',
           items: [
@@ -53,7 +85,7 @@ const site = withMermaid(
         '/architecture/': guide,
         '/guides/': guide,
         '/reference/': reference,
-        '/releases/': reference,
+        '/releases/': releases,
       },
       search: { provider: 'local' },
       outline: { level: [2, 3] },

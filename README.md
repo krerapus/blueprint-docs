@@ -35,4 +35,4 @@ The published URL for this project site is `https://krerapus.github.io/blueprint
 
 ## Versions
 
-`versions.yaml` records versions read from local checkouts. It is not a compatibility certificate. See `docs/releases/index.md`.
+`versions.yaml` records the CLI GitHub Release, core pack release, and Homebrew Formula, each with its source. It is not a compatibility certificate. Per-release notes live under `docs/releases/`. See `docs/releases/index.md`.

@@ -2,7 +2,7 @@
 
 Blueprint is a CLI plus versioned content packs. You install the CLI, mount the `core` pack, then project a profile into a **consumer** repository. Do not point `--target` at the CLI checkout itself.
 
-Sources: [agent-harness-blueprint README](https://github.com/krerapus/agent-harness-blueprint/blob/master/README.md), [docs/setup.md](https://github.com/krerapus/agent-harness-blueprint/blob/master/docs/setup.md), [docs/quick-start.md](https://github.com/krerapus/agent-harness-blueprint/blob/master/docs/quick-start.md). Local CLI `VERSION` read on 2026-12-13: `1.7.0`.
+Sources: [agent-harness-blueprint README](https://github.com/krerapus/agent-harness-blueprint/blob/master/README.md), [docs/setup.md](https://github.com/krerapus/agent-harness-blueprint/blob/master/docs/setup.md), [docs/quick-start.md](https://github.com/krerapus/agent-harness-blueprint/blob/master/docs/quick-start.md). CLI GitHub Release `v1.7.1` (2026-12-21).
 
 ## Introduction
 
@@ -52,6 +52,8 @@ blueprint doctor --target /path/to/your-repo
 `--runtime` is `cursor`, `claude`, `codex`, or `all`. Omit it on a TTY to pick interactively. In CI, pass it.
 
 `blueprint` with no command opens the menu when stdin is a TTY. `blueprint menu --target …` does the same for a known project.
+
+On the known-projects dashboard, before a target is picked, Blueprint checks for a newer CLI GitHub Release and a newer `core` pack. That screen shows the last sync line under the version. When something is outdated, a yellow `UPDATE AVAILABLE` panel shows the upgrade commands. Type `check` to force a refresh. Source: [docs/setup.md](https://github.com/krerapus/agent-harness-blueprint/blob/master/docs/setup.md). See [CLI 1.7.1](/releases/cli-1.7.1).
 
 ## Quick start
 

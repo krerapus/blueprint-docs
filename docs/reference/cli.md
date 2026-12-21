@@ -2,7 +2,7 @@
 
 Summarized from the [CLI README](https://github.com/krerapus/agent-harness-blueprint/blob/master/README.md) usage block, plus `switch` and `--depth` from [profiles](https://github.com/krerapus/agent-harness-blueprint/blob/master/docs/profiles.md) and [install depths](https://github.com/krerapus/agent-harness-blueprint/blob/master/docs/install-depths.md).
 
-This page is not generated. It was written against a local CLI checkout whose `VERSION` file read `1.7.0` on 2026-12-13. If the README and this page disagree, the README wins.
+This page is not generated. It was checked against the CLI README for GitHub Release `v1.7.1` on 2026-12-21. If the README and this page disagree, the README wins.
 
 ```text
 Usage: blueprint [<command>] [blueprint] [flags]
