@@ -63,7 +63,7 @@ blueprint assets install core
 blueprint install default --runtime all --target /path/to/your-repo
 ```
 
-The Formula in this workspace's `homebrew-blueprint` checkout is version **1.5.0**. The CLI checkout's `VERSION` file is **1.7.0**. Those are different files, not a promise that both are the current GitHub Release. See [Releases](/releases/).
+Tap master `Formula/blueprint.rb` is **1.7.1** and points at CLI GitHub Release `v1.7.1`. The published core pack is `core-v1.5.7`. Those are separate version lines, not a tested compatible set. See [Releases](/releases/).
 
 ## Next
 

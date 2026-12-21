@@ -1,6 +1,6 @@
 # Skills and commands
 
-Inventory source: [assets-blueprint docs/skills.md](https://github.com/krerapus/assets-blueprint/blob/master/docs/skills.md) and [slash commands](https://github.com/krerapus/agent-harness-blueprint/blob/master/docs/slash-commands.md). Pack version in the local catalog on 2026-12-13: core **1.5.7**. This list is a reading aid. The pack file is the source of truth.
+Inventory source: [assets-blueprint docs/skills.md](https://github.com/krerapus/assets-blueprint/blob/master/docs/skills.md) and [slash commands](https://github.com/krerapus/agent-harness-blueprint/blob/master/docs/slash-commands.md). Core pack GitHub Release `core-v1.5.7`; `catalog.yaml` pack `core` also declares **1.5.7**. This list is a reading aid. The pack file is the source of truth.
 
 ## Commands in the core pack
 

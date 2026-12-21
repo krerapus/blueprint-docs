@@ -1,18 +1,20 @@
-# Inspected from local checkouts on 2026-12-13.
-# These numbers are not a tested compatible set and are not GitHub Release tags
-# unless the source file itself points at a release.
+# Inspected 2026-12-21 for the CLI 1.7.1 docs refresh.
+# These numbers are not a tested compatible set.
+# Each version is labeled by the GitHub Release tag, catalog file, or Formula file it came from.
 blueprint:
-  inspected: "2026-12-13"
+  inspected: "2026-12-21"
+  trigger: cli-v1.7.1
   core:
-    version: "1.7.0"
-    source: agent-harness-blueprint/VERSION
-    meaning: CLI semver in the local checkout
+    version: "1.7.1"
+    source: GitHub Release v1.7.1 (agent-harness-blueprint)
+    meaning: Published CLI GitHub Release. Tag v1.7.1, published 2026-12-21T07:13:48Z
   assets:
     version: "1.5.7"
-    source: assets-blueprint/catalog.yaml (pack core)
-    meaning: Core pack version declared in the local catalog
+    source: GitHub Release core-v1.5.7; catalog.yaml pack core on assets-blueprint master
+    meaning: Published core pack GitHub Release. Catalog also declares 1.5.7
     cli_compat: ">=1.4.0 <2.0.0"
   homebrew:
-    version: "1.5.0"
-    source: homebrew-blueprint/Formula/blueprint.rb
-    meaning: Formula version. URLs point at the CLI GitHub Release v1.5.0
+    version: "1.7.1"
+    source: homebrew-blueprint tap master Formula/blueprint.rb
+    meaning: Formula version. URLs point at the CLI GitHub Release v1.7.1
+    changelog: homebrew-blueprint CHANGELOG.md last dated section is 1.5.0

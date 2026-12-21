@@ -1,6 +1,6 @@
 # Directory layout
 
-Two trees. Do not look for pack files inside the CLI repo. Sources: [CLI README layout](https://github.com/krerapus/agent-harness-blueprint/blob/master/README.md) and [compatibility](https://github.com/krerapus/agent-harness-blueprint/blob/master/docs/compatibility.md). Local CLI `VERSION`: `1.7.0` (2026-12-13).
+Two trees. Do not look for pack files inside the CLI repo. Sources: [CLI README layout](https://github.com/krerapus/agent-harness-blueprint/blob/master/README.md) and [compatibility](https://github.com/krerapus/agent-harness-blueprint/blob/master/docs/compatibility.md). CLI GitHub Release `v1.7.1` (2026-12-21).
 
 ## CLI repo
 
